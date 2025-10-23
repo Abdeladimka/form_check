@@ -1,0 +1,22 @@
+h2{
+    color:green;
+    text-decoration: underline;
+    size: 10px;
+}
+ul{
+    list-style: none;
+}
+
+#submit{
+    padding: 10px;
+    font-size:16px;
+
+    color: aliceblue;
+    background-color: rgb(0, 83, 160);
+    border-radius: 5px;
+    width: 100px;
+}
+#submit:hover{
+color: gold;
+background-color: black;
+    }
